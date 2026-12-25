@@ -1,3 +1,16 @@
+const firebaseReady = Promise.all([
+  import("https://www.gstatic.com/firebasejs/13.5.1/firebase-app.js"),
+  import("https://www.gstatic.com/firebasejs/13.5.1/firebase-auth.js"),
+  import("https://www.gstatic.com/firebasejs/13.5.1/firebase-firestore.js")
+]).then(([appSDK, authSDK, dbSDK]) => {
+  const app = appSDK.initializeApp(firebaseConfig);
+  return {
+    auth: authSDK.getAuth(app),
+    db: dbSDK.getFirestore(app),
+    authSDK,
+    dbSDK
+  };
+});
 const firebaseConfig = {
   apiKey: "AIzaSyCdT7kZnuZVSTa-bUCG5u-dcjG0S7gjlZk",
   authDomain: "ccyk-dating.firebaseapp.com",
