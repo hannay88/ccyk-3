@@ -1,3 +1,11 @@
+const firebaseConfig = {
+  apiKey: "AIzaSyCdT7kZnuZVSTa-bUCG5u-dcjG0S7gjlZk",
+  authDomain: "ccyk-dating.firebaseapp.com",
+  projectId: "ccyk-dating",
+  storageBucket: "ccyk-dating.firebasestorage.app",
+  messagingSenderId: "634812132663",
+  appId: "1:634812132663:web:b461cb82cd82d6f971beb2"
+};
 document.addEventListener("DOMContentLoaded", function () {
 
   // =========================
